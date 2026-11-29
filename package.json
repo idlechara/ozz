@@ -1,0 +1,12 @@
+{
+  "name": "ozz",
+  "version": "0.5.0",
+  "description": "A project journal that gives Claude Code durable, prioritized memory across sessions: plain Markdown files in your repo.",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/idlechara/ozz.git" },
+  "bin": { "ozz": ".claude/journal/install.js" },
+  "files": [".claude/journal/", ".claude/skills/consolidate/", ".claude/statusline.js", "journal/README.md"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test .claude/journal/test/" },
+  "keywords": ["claude", "claude-code", "memory", "journal", "agents"]
+}
