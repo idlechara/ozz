@@ -68,6 +68,10 @@ node .claude/journal/journal.js check      # validate before committing
 node --test .claude/journal/test/          # kit tests
 ```
 
+## Why it works this way
+
+The design comes from research on human memory, belief revision and LLM-agent memory. The research notes and a linked bibliography are in [docs/design/](docs/design/).
+
 ## Status
 
 ozz is young (v0.5) and tested on Linux. Known gaps:
